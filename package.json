@@ -24,6 +24,7 @@
     "@eslint/js": "^10.0.1",
     "@types/mock-fs": "^4.13.4",
     "@types/node": "^25.5.0",
+    "@types/write-file-atomic": "^4.0.3",
     "concurrently": "^9.2.1",
     "eslint": "^10.1.0",
     "eslint-plugin-simple-import-sort": "^12.1.1",
@@ -40,7 +41,6 @@
   "dependencies": {
     "@blaahaj/json": "^1.0.1",
     "@blaahaj/remap-errno": "^1.0.1",
-    "@types/write-file-atomic": "^4.0.3",
     "axios": "^1.13.6",
     "csv": "^6.5.1",
     "write-file-atomic": "^7.0.1"
